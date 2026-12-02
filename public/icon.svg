@@ -1,0 +1,7 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+  <rect width="96" height="96" rx="22" fill="#1D4ED8"/>
+  <path d="M48 16c-14 0-24 10.5-24 23.5 0 8.5 4.5 15.5 11.5 19.5V66c0 2.2 1.8 4 4 4h17c2.2 0 4-1.8 4-4v-7c7-4 11.5-11 11.5-19.5C72 26.5 62 16 48 16z" fill="#fff"/>
+  <rect x="39.5" y="72" width="17" height="4" rx="2" fill="#fff" opacity="0.7"/>
+  <rect x="42" y="78" width="12" height="3" rx="1.5" fill="#fff" opacity="0.5"/>
+  <text x="48" y="52" font-family="Sora,system-ui,sans-serif" font-size="20" font-weight="700" fill="#EA580C" text-anchor="middle">R$</text>
+</svg>

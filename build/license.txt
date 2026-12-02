@@ -1,0 +1,50 @@
+CONTRATO DE LICENÇA DE USO - PRECIFICADOR
+==========================================
+
+PARTES:
+LICENCIANTE: TI Sistemas - Assistência Técnica
+LICENCIADO: Usuário final que instala este software
+
+1. OBJETO
+Este contrato regula o uso do software "Precificador", ferramenta
+GRATUITA de apoio à precificação de produtos e serviços para micro
+e pequenas empresas.
+
+2. LICENÇA DE USO
+2.1. O software é disponibilizado GRATUITAMENTE para uso pessoal
+e comercial.
+2.2. O usuário pode instalar em quantos computadores desejar.
+2.3. É proibida a redistribuição, venda ou sublicenciamento do
+software sem autorização prévia por escrito.
+2.4. O código-fonte está disponível em repositório público no
+GitHub para fins de transparência e colaboração.
+
+3. LIMITAÇÃO DE RESPONSABILIDADE
+3.1. Os cálculos apresentados são ESTIMATIVAS e servem como
+ferramenta de APOIO à precificação.
+3.2. Este software NÃO substitui a orientação de um contador
+ou consultor financeiro.
+3.3. TI Sistemas não se responsabiliza por decisões comerciais
+baseadas exclusivamente nos cálculos do software.
+
+4. DADOS E PRIVACIDADE
+4.1. Todos os dados são armazenados LOCALMENTE no computador
+do usuário.
+4.2. Nenhum dado pessoal ou comercial é enviado para servidores
+externos sem consentimento explícito.
+4.3. O usuário é responsável pelo backup de seus dados.
+
+5. SUPORTE
+Para suporte técnico, dúvidas ou sugestões:
+WhatsApp: (88) 9306-9428
+E-mail: contato@tisistemasat.com
+
+6. DISPOSIÇÕES GERAIS
+6.1. Este contrato pode ser atualizado a qualquer momento.
+6.2. O uso continuado do software após atualizações implica
+aceitação dos novos termos.
+6.3. Foro: Comarca do domicílio do licenciante.
+
+Ao clicar em "Aceito", você concorda com todos os termos acima.
+
+© 2024-2026 TI Sistemas. Todos os direitos reservados.

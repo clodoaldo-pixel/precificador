@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  :root {
+    --azul-escuro: #1D4ED8;
+    --azul: #2563EB;
+    --azul-claro: #EFF6FF;
+    --laranja: #EA580C;
+    --laranja-claro: #FFF7ED;
+    --laranja-borda: #FB923C;
+    --texto: #1E293B;
+    --texto-suave: #64748B;
+    --superficie: #F8FAFC;
+    --borda: #E2E8F0;
+    --perigo: #DC2626;
+    --sucesso: #16A34A;
+    --sombra-card: 0 1px 4px rgba(30,78,216,0.08), 0 1px 2px rgba(30,78,216,0.04);
+
+    /* aliases para manter compatibilidade */
+    --verde-escuro: var(--azul-escuro);
+    --verde: var(--azul);
+    --verde-claro: var(--azul-claro);
+    --ouro: var(--laranja);
+    --ouro-claro: var(--laranja-claro);
+    --ouro-borda: var(--laranja-borda);
+  }
+
+  body {
+    font-family: 'Sora', sans-serif;
+    background-color: var(--superficie);
+    color: var(--texto);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  input, select, textarea {
+    font-family: 'Sora', sans-serif;
+  }
+}
+
+@layer components {
+  /* Inputs amarelos (convenção planilha) */
+  .input-amarelo {
+    @apply w-full rounded-lg px-3 py-2 text-sm border outline-none transition-all;
+    background: var(--ouro-claro);
+    border-color: var(--ouro-borda);
+    color: var(--texto);
+  }
+  .input-amarelo:focus {
+    border-color: var(--ouro);
+    box-shadow: 0 0 0 3px rgba(234,88,12,0.15);
+  }
+  .input-amarelo::placeholder { color: #A0A89E; }
+  .input-amarelo:read-only {
+    background: var(--superficie);
+    border-color: var(--borda);
+    color: var(--texto-suave);
+    cursor: default;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white rounded-xl p-5;
+    box-shadow: var(--sombra-card);
+    border: 1px solid var(--borda);
+  }
+
+  /* Botão primário */
+  .btn-primary {
+    @apply px-5 py-2.5 rounded-lg text-sm font-semibold text-white transition-all;
+    background: var(--verde-escuro);
+  }
+  .btn-primary:hover { background: var(--verde); }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  /* Botão secundário */
+  .btn-secondary {
+    @apply px-5 py-2.5 rounded-lg text-sm font-medium transition-all;
+    color: var(--verde-escuro);
+    border: 1.5px solid var(--borda);
+    background: white;
+  }
+  .btn-secondary:hover { background: var(--verde-claro); }
+
+  /* Botão ouro (CTA resultado) */
+  .btn-ouro {
+    @apply px-5 py-2.5 rounded-lg text-sm font-semibold transition-all;
+    background: var(--ouro);
+    color: var(--texto);
+  }
+  .btn-ouro:hover { filter: brightness(0.95); }
+
+  /* Labels de seção */
+  .label-secao {
+    @apply text-xs font-semibold uppercase tracking-widest mb-3;
+    color: var(--verde);
+    letter-spacing: 0.08em;
+  }
+
+  /* Valor resultado em destaque */
+  .valor-destaque {
+    @apply text-2xl font-bold;
+    color: var(--verde-escuro);
+  }
+
+  /* Status badges */
+  .badge-bom { @apply text-xs px-2.5 py-0.5 rounded-full font-medium bg-blue-100 text-blue-700; }
+  .badge-aviso { @apply text-xs px-2.5 py-0.5 rounded-full font-medium bg-amber-100 text-amber-700; }
+  .badge-ruim { @apply text-xs px-2.5 py-0.5 rounded-full font-medium bg-red-100 text-red-700; }
+
+  /* Tabela de dados */
+  .tabela-dados th {
+    @apply py-2 px-3 text-left text-xs font-semibold uppercase tracking-wide;
+    color: var(--texto-suave);
+    background: var(--superficie);
+    letter-spacing: 0.05em;
+  }
+  .tabela-dados td { @apply py-2 px-3 text-sm border-b; border-color: var(--borda); }
+  .tabela-dados tr:last-child td { border-bottom: none; }
+  .tabela-dados tr:hover td { background: var(--azul-claro); }
+}
